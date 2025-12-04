@@ -1,0 +1,101 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    color: #1a73e8;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ===== INPUT FIELDS ===== */
+.input-field {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    padding: 12px;
+    width: 100%;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #1559b6;
+}
+
+/* ===== PRICE CARD ===== */
+.price-card {
+    background: #ffffff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #1a73e8;
+    border-radius: 6px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.05);
+}
+
+.price-card h2 {
+    margin: 0;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ===== PORTFOLIO TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table tr th, table tr td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+table tr th {
+    background: #1a73e8;
+    color: white;
+}
+
+/* ===== PROFIT/LOSS COLORS ===== */
+.gain {
+    color: #0fa60f;
+    font-weight: bold;
+}
+
+.loss {
+    color: #d10b0b;
+    font-weight: bold;
+}

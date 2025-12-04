@@ -1,0 +1,22 @@
+-- database.sql
+CREATE DATABASE IF NOT EXISTS crypto_trackr CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE crypto_trackr;
+
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(150) NOT NULL,
+  email VARCHAR(200) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS portfolio (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NOT NULL,
+  coin_id VARCHAR(100) NOT NULL,   -- coingecko id e.g. 'bitcoin'
+  coin_symbol VARCHAR(50) NOT NULL,
+  amount DECIMAL(28,8) NOT NULL,
+  buy_price_usd DECIMAL(20,8) DEFAULT NULL,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
